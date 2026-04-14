@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be5729d2-1f0c-4e7a-a758-4b62e57871f2">
+  <name>УстановкаМобильногоПриложенияСканированиеЧековПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка мобильного приложения сканирование чеков простой интерфейс</value>
+  </synonym>
+  <location>Constant.УстановкаМобильногоПриложенияСканированиеЧековПростойИнтерфейс</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Организации.Command.ПростойИнтерфейс_МобильноеПриложениеСканированиеЧеков</content>
+  <content>Document.КассовыйЧекПодотчетногоЛица</content>
+  <content>InformationRegister.ДокументыПоКассовымЧекамПодотчетныхЛиц</content>
+  <content>InformationRegister.МобильноеПриложениеСканированиеЧеков</content>
+  <content>InformationRegister.КассовыеЧекиПодотчетныхЛицЗапросыДетальныхДанных</content>
+  <content>InformationRegister.СканированиеКассовыхЧековПодотчетныхЛиц</content>
+  <content>CommonForm.ПолучениеДанныхКассовогоЧекаПодотчетногоЛица</content>
+</mdclass:FunctionalOption>

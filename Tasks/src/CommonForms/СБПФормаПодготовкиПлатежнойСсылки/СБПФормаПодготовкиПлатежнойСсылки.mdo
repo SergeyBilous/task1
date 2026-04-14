@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90ccca48-c24e-4a4f-bfd5-58f4cda0b593">
+  <name>СБПФормаПодготовкиПлатежнойСсылки</name>
+  <synonym>
+    <key>ru</key>
+    <value>СБПФорма подготовки платежной ссылки</value>
+  </synonym>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f21de024-8043-42b3-acc4-6915cbed840e">
+  <producedTypes>
+    <refType typeId="d8aa1a07-7ba4-4e04-8960-9e25b1a1f71e" valueTypeId="ae2d6b2f-c133-4f40-a8f3-098ad40c274c"/>
+    <listType typeId="a8811b33-bdcc-42ab-bbdb-bc103b355586" valueTypeId="974fe387-ca68-4e8c-b4f1-79826c0d7f73"/>
+    <managerType typeId="6304a21b-f024-4e95-9c9b-b8f818eb81ab" valueTypeId="3f544861-0f2c-43a3-bf15-3103db7a81bd"/>
+  </producedTypes>
+  <name>ДействияСверкиИмущественныхНалогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Действия сверки имущественных налогов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5f90bd25-f6f1-4397-8b43-c3446381bae6">
+    <name>ОтправитьСообщениеОНаличииОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправить сообщение о наличии объектов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ae48d3b1-27ef-4fb5-bd03-0212440e84fb">
+    <name>ОтправитьЗаявлениеОЛьготе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправить заявление о льготе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="47dfec74-1fac-441a-b7f0-b6cdcf9c1d26">
+    <name>ОтправитьЗаявлениеОГибелиТС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправить заявление о гибели ТС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0b0bb972-8892-4dc9-b20a-4b52fff3cd60">
+    <name>ПерейтиКНастройкамОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перейти к настройкам объектов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a2eb77fe-8515-498f-9b5d-00e95f37bb34">
+    <name>ПерейтиКУчетуОС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перейти к учету ОС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="224f93c0-cf45-412c-af13-e801d1c0742a">
+    <name>СообщитьВСвободнойФорме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщить в свободной форме</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="058f2382-cfa5-4b97-b7ea-2ac586397c0d">
+    <name>ДоплатитьНалог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доплатить налог</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89ce076c-7bbb-4027-a41b-46bf0d8e3e55">
+  <name>ОтменаЕНВД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отмена ЕНВД</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

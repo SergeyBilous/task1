@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49950d5d-b281-43f6-9dae-eba91651b899">
+  <name>БизнесПроцессыЗаявокСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес-процессы заявок сотрудников</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.БизнесПроцессыЗаявокСотрудниковБазовый</content>
+  <parentSubsystem>Subsystem.ЗарплатаКадрыПриложения.Subsystem.ЗарплатаКадрыДляНебольшихОрганизаций</parentSubsystem>
+</mdclass:Subsystem>

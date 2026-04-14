@@ -1,0 +1,3705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
+  <title>
+    <key>ru</key>
+    <value>Статус подписи</value>
+  </title>
+  <items xsi:type="form:FormGroup">
+    <name>РезультатыПроверки</name>
+    <id>15</id>
+    <items xsi:type="form:Decoration">
+      <name>ДекорацияПустаяШапка</name>
+      <id>17</id>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <extendedTooltip>
+        <name>ДекорацияПустаяШапкаРасширеннаяПодсказка</name>
+        <id>19</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ДекорацияПустаяШапкаКонтекстноеМеню</name>
+        <id>18</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>Label</type>
+      <maxWidth>1</maxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <horizontalStretch>false</horizontalStretch>
+      <verticalStretch>false</verticalStretch>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
+      <name>ДиагностикаПодписи</name>
+      <id>235</id>
+      <displayImportance>Low</displayImportance>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаПроверкиШапка</name>
+        <id>1268</id>
+        <items xsi:type="form:Decoration">
+          <name>Логотип1С</name>
+          <id>1295</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>Логотип1СРасширеннаяПодсказка</name>
+            <id>1297</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>Логотип1СКонтекстноеМеню</name>
+            <id>1296</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:PictureDecorationExtInfo">
+            <picture xsi:type="core:PictureRef">
+              <picture>CommonPicture.Лого1С</picture>
+            </picture>
+            <fileDragMode>AsFileRef</fileDragMode>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ГруппаЗаголовкиОбщие</name>
+          <id>1293</id>
+          <items xsi:type="form:Decoration">
+            <name>ЗаголовокПредставлениеПроверки</name>
+            <id>1344</id>
+            <title>
+              <key>ru</key>
+              <value>Подпись верна</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ЗаголовокПредставлениеПроверкиРасширеннаяПодсказка</name>
+              <id>1346</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ЗаголовокПредставлениеПроверкиКонтекстноеМеню</name>
+              <id>1345</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <textColor xsi:type="core:ColorRef">
+              <color>Style.ЦветРазделаПанелиФункций</color>
+            </textColor>
+            <font xsi:type="core:FontRef">
+              <font>Style.УвеличенныйШрифтБЭД</font>
+              <height>12.0</height>
+            </font>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </items>
+          <items xsi:type="form:Decoration">
+            <name>ЗаголовокДатаПроверки</name>
+            <id>1255</id>
+            <title>
+              <key>ru</key>
+              <value>Проверено 08.12.2012 14:39</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ЗаголовокДатаПроверкиРасширеннаяПодсказка</name>
+              <id>1257</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ЗаголовокДатаПроверкиКонтекстноеМеню</name>
+              <id>1256</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <horizontalStretch>true</horizontalStretch>
+            <textColor xsi:type="core:ColorRef">
+              <color>Style.ПоясняющийТекст</color>
+            </textColor>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Группа заголовки общие</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Группа заголовки общие</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>ГруппаЗаголовкиОбщиеРасширеннаяПодсказка</name>
+            <id>1294</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Группа проверки</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа дата проверки МЧД</value>
+        </toolTip>
+        <groupVerticalAlign>Top</groupVerticalAlign>
+        <extendedTooltip>
+          <name>ГруппаПроверкиШапкаРасширеннаяПодсказка</name>
+          <id>1269</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>AlwaysHorizontal</group>
+          <verticalAlign>Top</verticalAlign>
+          <behavior>Auto</behavior>
+          <representation>WeakSeparation</representation>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <backColor xsi:type="core:ColorRef">
+            <color>Style.ToolTipBackColor</color>
+          </backColor>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ЗаголовокПодпись</name>
+        <id>1341</id>
+        <title>
+          <key>ru</key>
+          <value>Проверка подписи</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ЗаголовокПодписьРасширеннаяПодсказка</name>
+          <id>1343</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ЗаголовокПодписьКонтекстноеМеню</name>
+          <id>1342</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <font xsi:type="core:FontRef">
+          <font>Style.УвеличенныйШрифтБЭД</font>
+          <height>16.0</height>
+        </font>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаРезультатыПроверкаПодписи</name>
+        <id>240</id>
+        <items xsi:type="form:Decoration">
+          <name>ДекорацияОтступПроверкаПодписи</name>
+          <id>242</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ДекорацияОтступПроверкаПодписиРасширеннаяПодсказка</name>
+            <id>244</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ДекорацияОтступПроверкаПодписиКонтекстноеМеню</name>
+            <id>243</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>Label</type>
+          <width>3</width>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <horizontalStretch>false</horizontalStretch>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ГруппаПроверкаПодписи</name>
+          <id>245</id>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаПодписьНеВерна</name>
+            <id>474</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокПодписьНеВерна</name>
+              <id>476</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокПодписьНеВернаКартинка</name>
+                <id>478</id>
+                <title>
+                  <key>ru</key>
+                  <value>Подпись не верна</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокПодписьНеВернаКартинкаРасширеннаяПодсказка</name>
+                  <id>480</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокПодписьНеВернаКартинкаКонтекстноеМеню</name>
+                  <id>479</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.КрасныйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокПодписьНеВернаТекст</name>
+                <id>1347</id>
+                <title>
+                  <key>ru</key>
+                  <value>Документ был изменен после подписания</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокПодписьНеВернаТекстРасширеннаяПодсказка</name>
+                  <id>1349</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокПодписьНеВернаТекстКонтекстноеМеню</name>
+                  <id>1348</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаНеУдачнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Подпись не верна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Заголовок подпись не верна</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ЗаголовокПодписьНеВернаРасширеннаяПодсказка</name>
+                <id>477</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаПодписьНеВернаПодсказка</name>
+              <id>484</id>
+              <items xsi:type="form:Decoration">
+                <name>ОтступПодписьНеверна</name>
+                <id>486</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ОтступПодписьНевернаРасширеннаяПодсказка</name>
+                  <id>488</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОтступПодписьНевернаКонтекстноеМеню</name>
+                  <id>487</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <width>1</width>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ПредставлениеПодписьНеВернаПоле</name>
+                <id>1298</id>
+                <displayImportance>VeryLow</displayImportance>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ПредставлениеПодписьНеВернаПоле</segments>
+                </dataPath>
+                <skipOnInput>true</skipOnInput>
+                <titleLocation>None</titleLocation>
+                <extendedTooltip>
+                  <name>ПредставлениеПодписьНеВернаПолеРасширеннаяПодсказка</name>
+                  <id>1300</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ПредставлениеПодписьНеВернаПолеКонтекстноеМеню</name>
+                  <id>1299</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>InputField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:InputFieldExtInfo">
+                  <maxWidth>32</maxWidth>
+                  <height>1</height>
+                  <maxHeight>2</maxHeight>
+                  <verticalStretch>false</verticalStretch>
+                  <wrap>true</wrap>
+                  <multiLine>true</multiLine>
+                  <typeDomainEnabled>true</typeDomainEnabled>
+                  <borderColor xsi:type="core:ColorRef">
+                    <color>Style.FormBackColor</color>
+                  </borderColor>
+                  <textSize>Normal</textSize>
+                  <heightControlVariant>InFormRows</heightControlVariant>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Группа подпись не верна подсказка</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись не верна подсказка</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаПодписьНеВернаПодсказкаРасширеннаяПодсказка</name>
+                <id>485</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Подпись не верна</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа подпись не верна</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаПодписьНеВернаРасширеннаяПодсказка</name>
+              <id>475</id>
+              <formatted>true</formatted>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <verticalSpacing>None</verticalSpacing>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаПодписьВерна</name>
+            <id>528</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокПодписьВерна</name>
+              <id>530</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокПодписьВернаКартинка</name>
+                <id>532</id>
+                <title>
+                  <key>ru</key>
+                  <value>Подпись верна</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокПодписьВернаКартинкаРасширеннаяПодсказка</name>
+                  <id>534</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокПодписьВернаКартинкаКонтекстноеМеню</name>
+                  <id>533</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокПодписьВернаТекст</name>
+                <id>1350</id>
+                <title>
+                  <key>ru</key>
+                  <value>Документ подписан и не менялся</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокПодписьВернаТекстРасширеннаяПодсказка</name>
+                  <id>1352</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокПодписьВернаТекстКонтекстноеМеню</name>
+                  <id>1351</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Подпись верна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Заголовок подпись верна</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ЗаголовокПодписьВернаРасширеннаяПодсказка</name>
+                <id>531</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Подпись верна</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа подпись верна</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаПодписьВернаРасширеннаяПодсказка</name>
+              <id>529</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>AlwaysHorizontal</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Группа проверка подписи</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Группа проверка подписи</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>ГруппаПроверкаПодписиРасширеннаяПодсказка</name>
+            <id>246</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Статус подписи</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа результаты проверка подписи</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаРезультатыПроверкаПодписиРасширеннаяПодсказка</name>
+          <id>241</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Диагностика подписи</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Диагностика подписи</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>ДиагностикаПодписиРасширеннаяПодсказка</name>
+        <id>236</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>Vertical</group>
+        <behavior>Auto</behavior>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
+      <name>ДиагностикаМЧД</name>
+      <id>1090</id>
+      <items xsi:type="form:Decoration">
+        <name>ДекорацияРазделительПодвалаРазделов</name>
+        <id>1258</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ДекорацияРазделительПодвалаРазделовРасширеннаяПодсказка</name>
+          <id>1260</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ДекорацияРазделительПодвалаРазделовКонтекстноеМеню</name>
+          <id>1259</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <verticalStretch>true</verticalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаЗаголовокМЧД</name>
+        <id>1266</id>
+        <items xsi:type="form:Decoration">
+          <name>ЗаголовокМЧД</name>
+          <id>1338</id>
+          <title>
+            <key>ru</key>
+            <value>Проверка доверенности</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ЗаголовокМЧДРасширеннаяПодсказка</name>
+            <id>1340</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ЗаголовокМЧДКонтекстноеМеню</name>
+            <id>1339</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <font xsi:type="core:FontRef">
+            <font>Style.УвеличенныйШрифтБЭД</font>
+            <height>16.0</height>
+          </font>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </items>
+        <items xsi:type="form:Decoration">
+          <name>ОткрытьМЧД</name>
+          <id>1273</id>
+          <title>
+            <key>ru</key>
+            <value>Открыть</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ОткрытьМЧДРасширеннаяПодсказка</name>
+            <id>1275</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОткрытьМЧДКонтекстноеМеню</name>
+            <id>1274</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <skipOnInput>false</skipOnInput>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <handlers>
+              <event>Click</event>
+              <name>ОткрытьМЧДНажатие</name>
+            </handlers>
+            <hyperlink>true</hyperlink>
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Группа заголовок МЧД</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа заголовок МЧД</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаЗаголовокМЧДРасширеннаяПодсказка</name>
+          <id>1267</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Auto</behavior>
+          <representation>WeakSeparation</representation>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаРезультатыПроверкаМЧД</name>
+        <id>841</id>
+        <items xsi:type="form:Decoration">
+          <name>ДекорацияОтступПроверкаМЧД</name>
+          <id>843</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ДекорацияОтступПроверкаМЧДРасширеннаяПодсказка</name>
+            <id>845</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ДекорацияОтступПроверкаМЧДКонтекстноеМеню</name>
+            <id>844</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>Label</type>
+          <width>3</width>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <horizontalStretch>false</horizontalStretch>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ГруппаПроверкаМЧД</name>
+          <id>846</id>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДНеДействительна</name>
+            <id>1147</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокМЧДНеДействительна</name>
+              <id>1149</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДНеДействительнаКартинка</name>
+                <id>1151</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность действительна</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДНеДействительнаКартинкаРасширеннаяПодсказка</name>
+                  <id>1153</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДНеДействительнаКартинкаКонтекстноеМеню</name>
+                  <id>1152</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.ЖелтыйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДНеДействительнаТекст</name>
+                <id>1359</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность недействительна (в реестре) </value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДНеДействительнаТекстРасширеннаяПодсказка</name>
+                  <id>1361</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДНеДействительнаТекстКонтекстноеМеню</name>
+                  <id>1360</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <titleTextColor xsi:type="core:ColorRef">
+                <color>Web.DarkOliveGreen</color>
+              </titleTextColor>
+              <extendedTooltip>
+                <name>ЗаголовокМЧДНеДействительнаРасширеннаяПодсказка</name>
+                <id>1150</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Collapsible</behavior>
+                <collapsed>true</collapsed>
+                <controlRepresentation>Button</controlRepresentation>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДНеДействительнаПодсказка</name>
+              <id>1310</id>
+              <items xsi:type="form:Decoration">
+                <name>ОтступМЧДНеДействительнаПодсказка</name>
+                <id>1307</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ОтступМЧДНеДействительнаПодсказкаРасширеннаяПодсказка</name>
+                  <id>1309</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОтступМЧДНеДействительнаПодсказкаКонтекстноеМеню</name>
+                  <id>1308</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <width>1</width>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ПредставлениеМЧДНеДействительнаПоле</name>
+                <id>1317</id>
+                <displayImportance>VeryLow</displayImportance>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ПредставлениеМЧДНеДействительнаПоле</segments>
+                </dataPath>
+                <skipOnInput>true</skipOnInput>
+                <titleLocation>None</titleLocation>
+                <extendedTooltip>
+                  <name>ПредставлениеМЧДНеДействительнаПолеРасширеннаяПодсказка</name>
+                  <id>1319</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ПредставлениеМЧДНеДействительнаПолеКонтекстноеМеню</name>
+                  <id>1318</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>InputField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:InputFieldExtInfo">
+                  <maxWidth>32</maxWidth>
+                  <height>1</height>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <verticalStretch>false</verticalStretch>
+                  <wrap>true</wrap>
+                  <multiLine>true</multiLine>
+                  <typeDomainEnabled>true</typeDomainEnabled>
+                  <borderColor xsi:type="core:ColorRef">
+                    <color>Style.FormBackColor</color>
+                  </borderColor>
+                  <textSize>Normal</textSize>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Группа МЧДНе действительна подсказка</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа МЧДНе действительна подсказка</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДНеДействительнаПодсказкаРасширеннаяПодсказка</name>
+                <id>1311</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Доверенность не действительна</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа успех проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДНеДействительнаРасширеннаяПодсказка</name>
+              <id>1148</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <verticalSpacing>None</verticalSpacing>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДДействительна</name>
+            <id>884</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокМЧДДействительна</name>
+              <id>886</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДДействительнаКартинка</name>
+                <id>888</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность действительна</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДДействительнаКартинкаРасширеннаяПодсказка</name>
+                  <id>890</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДДействительнаКартинкаКонтекстноеМеню</name>
+                  <id>889</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДДействительнаТекст</name>
+                <id>1362</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность действительна (в реестре) </value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДДействительнаТекстРасширеннаяПодсказка</name>
+                  <id>1364</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДДействительнаТекстКонтекстноеМеню</name>
+                  <id>1363</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность действительна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Заголовок успех проверка подписи</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ЗаголовокМЧДДействительнаРасширеннаяПодсказка</name>
+                <id>887</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Доверенность действительна</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа успех проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДДействительнаРасширеннаяПодсказка</name>
+              <id>885</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДПроверкаСопоставлениеПредставителя</name>
+            <id>1117</id>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДПредставительНеСопоставлен</name>
+              <id>1119</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДПредставительНеСопоставлен</name>
+                <id>1121</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДПредставительНеСопоставленКартинка</name>
+                  <id>1123</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Подпись не верна</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДПредставительНеСопоставленКартинкаРасширеннаяПодсказка</name>
+                    <id>1125</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДПредставительНеСопоставленКартинкаКонтекстноеМеню</name>
+                    <id>1124</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.КрасныйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДПредставительНеСопоставленТекст</name>
+                  <id>1365</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Представитель не соответствует подписывающему</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДПредставительНеСопоставленТекстРасширеннаяПодсказка</name>
+                    <id>1367</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДПредставительНеСопоставленТекстКонтекстноеМеню</name>
+                    <id>1366</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаНеУдачнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Подпись не верна</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок подпись не верна</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДПредставительНеСопоставленРасширеннаяПодсказка</name>
+                  <id>1122</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormGroup">
+                <name>ГруппаМЧДПредставительНеСопоставленПодсказка</name>
+                <id>1129</id>
+                <items xsi:type="form:Decoration">
+                  <name>ОтступМЧДПредставительНеСопоставлен</name>
+                  <id>1131</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ОтступМЧДПредставительНеСопоставленРасширеннаяПодсказка</name>
+                    <id>1133</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ОтступМЧДПредставительНеСопоставленКонтекстноеМеню</name>
+                    <id>1132</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:FormField">
+                  <name>ПредставлениеМЧДПредставительНеСопоставленПоле</name>
+                  <id>1320</id>
+                  <displayImportance>VeryLow</displayImportance>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>ПредставлениеМЧДПредставительНеСопоставленПоле</segments>
+                  </dataPath>
+                  <skipOnInput>true</skipOnInput>
+                  <titleLocation>None</titleLocation>
+                  <extendedTooltip>
+                    <name>ПредставлениеМЧДПредставительНеСопоставленПолеРасширеннаяПодсказка</name>
+                    <id>1322</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ПредставлениеМЧДПредставительНеСопоставленПолеКонтекстноеМеню</name>
+                    <id>1321</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>InputField</type>
+                  <editMode>Enter</editMode>
+                  <showInHeader>true</showInHeader>
+                  <headerHorizontalAlign>Left</headerHorizontalAlign>
+                  <showInFooter>true</showInFooter>
+                  <extInfo xsi:type="form:InputFieldExtInfo">
+                    <maxWidth>32</maxWidth>
+                    <height>1</height>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <verticalStretch>false</verticalStretch>
+                    <wrap>true</wrap>
+                    <multiLine>true</multiLine>
+                    <typeDomainEnabled>true</typeDomainEnabled>
+                    <borderColor xsi:type="core:ColorRef">
+                      <color>Style.FormBackColor</color>
+                    </borderColor>
+                    <textSize>Normal</textSize>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Группа подпись не верна подсказка</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Группа подпись не верна подсказка</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ГруппаМЧДПредставительНеСопоставленПодсказкаРасширеннаяПодсказка</name>
+                  <id>1130</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Подпись не верна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись не верна</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДПредставительНеСопоставленРасширеннаяПодсказка</name>
+                <id>1120</id>
+                <formatted>true</formatted>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>Vertical</group>
+                <verticalSpacing>None</verticalSpacing>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДПредставительСопоставлен</name>
+              <id>1137</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДПодписьПредставителяСопоставлена</name>
+                <id>1139</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДПодписьПредставителяСопоставленаКартинка</name>
+                  <id>1141</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Подпись верна</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДПодписьПредставителяСопоставленаКартинкаРасширеннаяПодсказка</name>
+                    <id>1143</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДПодписьПредставителяСопоставленаКартинкаКонтекстноеМеню</name>
+                    <id>1142</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДПодписьПредставителяСопоставленаТекст</name>
+                  <id>1368</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Представитель соответствует подписывающему</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДПодписьПредставителяСопоставленаТекстРасширеннаяПодсказка</name>
+                    <id>1370</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДПодписьПредставителяСопоставленаТекстКонтекстноеМеню</name>
+                    <id>1369</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Подпись верна</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок подпись верна</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДПодписьПредставителяСопоставленаРасширеннаяПодсказка</name>
+                  <id>1140</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>HorizontalIfPossible</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Подпись верна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись верна</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДПредставительСопоставленРасширеннаяПодсказка</name>
+                <id>1138</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДПроверкаСопоставлениеПредставителяРасширеннаяПодсказка</name>
+              <id>1118</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДПроверкаСопоставлениеДоверителя</name>
+            <id>1244</id>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДДоверительНеСопоставлен</name>
+              <id>1094</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДДоверительНеСопоставлен</name>
+                <id>1096</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДДоверительНеСопоставленКартинка</name>
+                  <id>1098</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Доверенность отозвана</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДДоверительНеСопоставленКартинкаРасширеннаяПодсказка</name>
+                    <id>1100</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДДоверительНеСопоставленКартинкаКонтекстноеМеню</name>
+                    <id>1099</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.КрасныйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДДоверительНеСопоставленТекст</name>
+                  <id>1371</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Доверитель не соответствует организации в документе</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДДоверительНеСопоставленТекстРасширеннаяПодсказка</name>
+                    <id>1373</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДДоверительНеСопоставленТекстКонтекстноеМеню</name>
+                    <id>1372</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаНеУдачнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность отозвана</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок подпись не проверена</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДДоверительНеСопоставленРасширеннаяПодсказка</name>
+                  <id>1097</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormGroup">
+                <name>ГруппаМЧДДоверительНеСопоставленПодсказка</name>
+                <id>1104</id>
+                <items xsi:type="form:Decoration">
+                  <name>ОтступМЧДДоверительНеСопоставлен</name>
+                  <id>1106</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ОтступМЧДДоверительНеСопоставленРасширеннаяПодсказка</name>
+                    <id>1108</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ОтступМЧДДоверительНеСопоставленКонтекстноеМеню</name>
+                    <id>1107</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:FormField">
+                  <name>ПредставлениеМЧДДоверительНеСопоставленПоле</name>
+                  <id>1323</id>
+                  <displayImportance>VeryLow</displayImportance>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>ПредставлениеМЧДДоверительНеСопоставленПоле</segments>
+                  </dataPath>
+                  <skipOnInput>true</skipOnInput>
+                  <titleLocation>None</titleLocation>
+                  <extendedTooltip>
+                    <name>ПредставлениеМЧДДоверительНеСопоставленПолеРасширеннаяПодсказка</name>
+                    <id>1325</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ПредставлениеМЧДДоверительНеСопоставленПолеКонтекстноеМеню</name>
+                    <id>1324</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>InputField</type>
+                  <editMode>Enter</editMode>
+                  <showInHeader>true</showInHeader>
+                  <headerHorizontalAlign>Left</headerHorizontalAlign>
+                  <showInFooter>true</showInFooter>
+                  <extInfo xsi:type="form:InputFieldExtInfo">
+                    <maxWidth>32</maxWidth>
+                    <height>1</height>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <verticalStretch>false</verticalStretch>
+                    <wrap>true</wrap>
+                    <multiLine>true</multiLine>
+                    <typeDomainEnabled>true</typeDomainEnabled>
+                    <borderColor xsi:type="core:ColorRef">
+                      <color>Style.FormBackColor</color>
+                    </borderColor>
+                    <textSize>Normal</textSize>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность отозвана</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Группа подпись не проверена подсказка</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ГруппаМЧДДоверительНеСопоставленПодсказкаРасширеннаяПодсказка</name>
+                  <id>1105</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность отозвана</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись не проверена</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДДоверительНеСопоставленРасширеннаяПодсказка</name>
+                <id>1095</id>
+                <formatted>true</formatted>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>Vertical</group>
+                <verticalSpacing>None</verticalSpacing>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДДоверительСопоставлен</name>
+              <id>1157</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДДоверительСопоставлен</name>
+                <id>1159</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДДоверительСопоставленКартинка</name>
+                  <id>1161</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Доверенность действительна</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДДоверительСопоставленКартинкаРасширеннаяПодсказка</name>
+                    <id>1163</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДДоверительСопоставленКартинкаКонтекстноеМеню</name>
+                    <id>1162</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДДоверительСопоставленТекст</name>
+                  <id>1374</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Доверитель соответствует организации в документе </value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДДоверительСопоставленТекстРасширеннаяПодсказка</name>
+                    <id>1376</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДДоверительСопоставленТекстКонтекстноеМеню</name>
+                    <id>1375</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность действительна</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок успех проверка подписи</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДДоверительСопоставленРасширеннаяПодсказка</name>
+                  <id>1160</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>HorizontalIfPossible</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность действительна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа успех проверка подписи</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДДоверительСопоставленРасширеннаяПодсказка</name>
+                <id>1158</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДПроверкаСопоставлениеДоверителяРасширеннаяПодсказка</name>
+              <id>1245</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДПроверкаСрокаДействия</name>
+            <id>1242</id>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДСрокДействияНеДействителен</name>
+              <id>1018</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДСрокДействияНеДействителен</name>
+                <id>1020</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДСрокДействияНеДействителенКартинка</name>
+                  <id>1022</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Срок действия доверенности не наступил</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДСрокДействияНеДействителенКартинкаРасширеннаяПодсказка</name>
+                    <id>1024</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДСрокДействияНеДействителенКартинкаКонтекстноеМеню</name>
+                    <id>1023</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.КрасныйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДСрокДействияНеДействителенТекст</name>
+                  <id>1377</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Срок действия не соответствует дате документа </value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДСрокДействияНеДействителенТекстРасширеннаяПодсказка</name>
+                    <id>1379</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДСрокДействияНеДействителенТекстКонтекстноеМеню</name>
+                    <id>1378</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаНеУдачнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Срок действия доверенности не наступил</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок подпись не проверена</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДСрокДействияНеДействителенРасширеннаяПодсказка</name>
+                  <id>1021</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormGroup">
+                <name>ГруппаМЧДСрокДействияНеДействителенПодсказка</name>
+                <id>1028</id>
+                <items xsi:type="form:Decoration">
+                  <name>ОтступМЧДСрокДействияНеДействителен</name>
+                  <id>1030</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ОтступМЧДСрокДействияНеДействителенРасширеннаяПодсказка</name>
+                    <id>1032</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ОтступМЧДСрокДействияНеДействителенКонтекстноеМеню</name>
+                    <id>1031</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:FormField">
+                  <name>ПредставлениеМЧДСрокДействияНеДействителенПоле</name>
+                  <id>1326</id>
+                  <displayImportance>VeryLow</displayImportance>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>ПредставлениеМЧДСрокДействияНеДействителенПоле</segments>
+                  </dataPath>
+                  <skipOnInput>true</skipOnInput>
+                  <titleLocation>None</titleLocation>
+                  <extendedTooltip>
+                    <name>ПредставлениеМЧДСрокДействияНеДействителенПолеРасширеннаяПодсказка</name>
+                    <id>1328</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ПредставлениеМЧДСрокДействияНеДействителенПолеКонтекстноеМеню</name>
+                    <id>1327</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>InputField</type>
+                  <editMode>Enter</editMode>
+                  <showInHeader>true</showInHeader>
+                  <headerHorizontalAlign>Left</headerHorizontalAlign>
+                  <showInFooter>true</showInFooter>
+                  <extInfo xsi:type="form:InputFieldExtInfo">
+                    <maxWidth>32</maxWidth>
+                    <height>1</height>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <verticalStretch>false</verticalStretch>
+                    <wrap>true</wrap>
+                    <multiLine>true</multiLine>
+                    <typeDomainEnabled>true</typeDomainEnabled>
+                    <borderColor xsi:type="core:ColorRef">
+                      <color>Style.FormBackColor</color>
+                    </borderColor>
+                    <textSize>Normal</textSize>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Срок действия доверенности не наступил</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Группа подпись не проверена подсказка</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ГруппаМЧДСрокДействияНеДействителенПодсказкаРасширеннаяПодсказка</name>
+                  <id>1029</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>AlwaysHorizontal</group>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Срок действия доверенности не наступил</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись не проверена</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДСрокДействияНеДействителенРасширеннаяПодсказка</name>
+                <id>1019</id>
+                <formatted>true</formatted>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>Vertical</group>
+                <verticalSpacing>None</verticalSpacing>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДСрокДействияДействителен</name>
+              <id>1167</id>
+              <items xsi:type="form:FormGroup">
+                <name>ЗаголовокМЧДСрокДействияДействителен</name>
+                <id>1169</id>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДСрокДействияДействителенКартинка</name>
+                  <id>1171</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Доверенность действительна</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДСрокДействияДействителенКартинкаРасширеннаяПодсказка</name>
+                    <id>1173</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДСрокДействияДействителенКартинкаКонтекстноеМеню</name>
+                    <id>1172</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:PictureDecorationExtInfo">
+                    <picture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                    </picture>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ЗаголовокМЧДСрокДействияДействителенТекст</name>
+                  <id>1380</id>
+                  <title>
+                    <key>ru</key>
+                    <value>Срок действия соответствует дате документа</value>
+                  </title>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ЗаголовокМЧДСрокДействияДействителенТекстРасширеннаяПодсказка</name>
+                    <id>1382</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ЗаголовокМЧДСрокДействияДействителенТекстКонтекстноеМеню</name>
+                    <id>1381</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                  </textColor>
+                  <font xsi:type="core:FontRef">
+                    <font>Style.УвеличенныйШрифтБЭД</font>
+                  </font>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность действительна</value>
+                </title>
+                <toolTip>
+                  <key>ru</key>
+                  <value>Заголовок успех проверка подписи</value>
+                </toolTip>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДСрокДействияДействителенРасширеннаяПодсказка</name>
+                  <id>1170</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>HorizontalIfPossible</group>
+                  <horizontalSpacing>Half</horizontalSpacing>
+                  <verticalAlign>Center</verticalAlign>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность действительна</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа успех проверка подписи</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДСрокДействияДействителенРасширеннаяПодсказка</name>
+                <id>1168</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДПроверкаСрокаДействияРасширеннаяПодсказка</name>
+              <id>1243</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value> Группа проверка подписей</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Группа проверка подписей</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>ГруппаПроверкаМЧДРасширеннаяПодсказка</name>
+            <id>847</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Проверка машиночитаемой доверенности</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа результаты проверка МЧД</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаРезультатыПроверкаМЧДРасширеннаяПодсказка</name>
+          <id>842</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаРезультатыПроверкаМЧДОператоромЭДО</name>
+        <id>947</id>
+        <items xsi:type="form:Decoration">
+          <name>ДекорацияОтступПроверкаМЧДОператоромЭДО</name>
+          <id>949</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ДекорацияОтступПроверкаМЧДОператоромЭДОРасширеннаяПодсказка</name>
+            <id>951</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ДекорацияОтступПроверкаМЧДОператоромЭДОКонтекстноеМеню</name>
+            <id>950</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>Label</type>
+          <width>3</width>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <horizontalStretch>false</horizontalStretch>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ГруппаПроверкаМЧДОператоромЭДО</name>
+          <id>952</id>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДНеПроверенаОператоромЭДО</name>
+            <id>954</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокМЧДНеПроверенаОператоромЭДО</name>
+              <id>956</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДНеПроверенаОператоромЭДОКартинка</name>
+                <id>958</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность не проверена оператором ЭДО</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДНеПроверенаОператоромЭДОКартинкаРасширеннаяПодсказка</name>
+                  <id>960</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДНеПроверенаОператоромЭДОКартинкаКонтекстноеМеню</name>
+                  <id>959</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.КрасныйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДНеПроверенаОператоромЭДОТекст</name>
+                <id>1395</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность не подтверждена оператором ЭДО</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДНеПроверенаОператоромЭДОТекстРасширеннаяПодсказка</name>
+                  <id>1397</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДНеПроверенаОператоромЭДОТекстКонтекстноеМеню</name>
+                  <id>1396</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаНеУдачнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность не проверена оператором ЭДО</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Заголовок подпись не верна</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ЗаголовокМЧДНеПроверенаОператоромЭДОРасширеннаяПодсказка</name>
+                <id>957</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаМЧДНеПроверенаОператоромЭДОПодсказка</name>
+              <id>964</id>
+              <items xsi:type="form:Decoration">
+                <name>ОтступМЧДНеПроверенаОператоромЭДО</name>
+                <id>966</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ОтступМЧДНеПроверенаОператоромЭДОРасширеннаяПодсказка</name>
+                  <id>968</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОтступМЧДНеПроверенаОператоромЭДОКонтекстноеМеню</name>
+                  <id>967</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <width>1</width>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ПредставлениеМЧДНеПроверенаОператоромЭДОПоле</name>
+                <id>1335</id>
+                <displayImportance>VeryLow</displayImportance>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ПредставлениеМЧДНеПроверенаОператоромЭДОПоле</segments>
+                </dataPath>
+                <skipOnInput>true</skipOnInput>
+                <titleLocation>None</titleLocation>
+                <extendedTooltip>
+                  <name>ПредставлениеМЧДНеПроверенаОператоромЭДОПолеРасширеннаяПодсказка</name>
+                  <id>1337</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ПредставлениеМЧДНеПроверенаОператоромЭДОПолеКонтекстноеМеню</name>
+                  <id>1336</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>InputField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:InputFieldExtInfo">
+                  <maxWidth>32</maxWidth>
+                  <height>1</height>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <verticalStretch>false</verticalStretch>
+                  <wrap>true</wrap>
+                  <multiLine>true</multiLine>
+                  <typeDomainEnabled>true</typeDomainEnabled>
+                  <borderColor xsi:type="core:ColorRef">
+                    <color>Style.FormBackColor</color>
+                  </borderColor>
+                  <textSize>Normal</textSize>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность не проверена оператором ЭДО</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Группа подпись не верна подсказка</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ГруппаМЧДНеПроверенаОператоромЭДОПодсказкаРасширеннаяПодсказка</name>
+                <id>965</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>AlwaysHorizontal</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Доверенность не проверена оператором ЭДО</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа подпись не верна</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДНеПроверенаОператоромЭДОРасширеннаяПодсказка</name>
+              <id>955</id>
+              <formatted>true</formatted>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <verticalSpacing>None</verticalSpacing>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаМЧДПроверенаОператоромЭДО</name>
+            <id>990</id>
+            <items xsi:type="form:FormGroup">
+              <name>ЗаголовокМЧДПроверенаОпреаторомЭДО</name>
+              <id>992</id>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДПроверенаОпреаторомЭДОКартинка</name>
+                <id>994</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность проверена оператором ЭДО</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДПроверенаОпреаторомЭДОКартинкаРасширеннаяПодсказка</name>
+                  <id>996</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДПроверенаОпреаторомЭДОКартинкаКонтекстноеМеню</name>
+                  <id>995</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:PictureDecorationExtInfo">
+                  <picture xsi:type="core:PictureRef">
+                    <picture>CommonPicture.ЗеленыйШарБЭД</picture>
+                  </picture>
+                </extInfo>
+              </items>
+              <items xsi:type="form:Decoration">
+                <name>ЗаголовокМЧДПроверенаОпреаторомЭДОТекст</name>
+                <id>1398</id>
+                <title>
+                  <key>ru</key>
+                  <value>Доверенность подтверждена оператором ЭДО</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЗаголовокМЧДПроверенаОпреаторомЭДОТекстРасширеннаяПодсказка</name>
+                  <id>1400</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ЗаголовокМЧДПроверенаОпреаторомЭДОТекстКонтекстноеМеню</name>
+                  <id>1399</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.ЦветТекстаУспешнаяПроверкаМЧД</color>
+                </textColor>
+                <font xsi:type="core:FontRef">
+                  <font>Style.УвеличенныйШрифтБЭД</font>
+                </font>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Доверенность проверена оператором ЭДО</value>
+              </title>
+              <toolTip>
+                <key>ru</key>
+                <value>Заголовок успех проверка подписи</value>
+              </toolTip>
+              <extendedTooltip>
+                <name>ЗаголовокМЧДПроверенаОпреаторомЭДОРасширеннаяПодсказка</name>
+                <id>993</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <horizontalSpacing>Half</horizontalSpacing>
+                <verticalAlign>Center</verticalAlign>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Доверенность проверена оператором ЭДО</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа успех проверка подписи</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаМЧДПроверенаОператоромЭДОРасширеннаяПодсказка</name>
+              <id>991</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Проверка оператором ЭДО</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Группа проверка подписей</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>ГруппаПроверкаМЧДОператоромЭДОРасширеннаяПодсказка</name>
+            <id>953</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Проверка оператором ЭДО</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа результаты проверка МЧДОператором ЭДО</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаРезультатыПроверкаМЧДОператоромЭДОРасширеннаяПодсказка</name>
+          <id>948</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Диагностика подписи</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Диагностика подписи</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>ДиагностикаМЧДРасширеннаяПодсказка</name>
+        <id>1091</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>Vertical</group>
+        <behavior>Auto</behavior>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <items xsi:type="form:Decoration">
+      <name>ДекорацияРазделительПодвала</name>
+      <id>780</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <extendedTooltip>
+        <name>ДекорацияРазделительПодвалаРасширеннаяПодсказка</name>
+        <id>782</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ДекорацияРазделительПодвалаКонтекстноеМеню</name>
+        <id>781</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <verticalStretch>true</verticalStretch>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Результаты проверки</value>
+    </title>
+    <toolTip>
+      <key>ru</key>
+      <value>Результаты проверки</value>
+    </toolTip>
+    <horizontalStretch>false</horizontalStretch>
+    <verticalStretch>false</verticalStretch>
+    <extendedTooltip>
+      <name>РезультатыПроверкиРасширеннаяПодсказка</name>
+      <id>16</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>Vertical</group>
+      <behavior>Auto</behavior>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormGroup">
+    <name>ГруппаКоманднаяПанель</name>
+    <id>1</id>
+    <items xsi:type="form:Button">
+      <name>Закрыть</name>
+      <id>1312</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <defaultItem>true</defaultItem>
+      <extendedTooltip>
+        <name>ЗакрытьРасширеннаяПодсказка</name>
+        <id>1313</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualButton</type>
+      <commandName>Form.StandardCommand.Close</commandName>
+      <representation>Auto</representation>
+      <defaultButton>true</defaultButton>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <placementArea>UserCmds</placementArea>
+      <representationInContextMenu>Auto</representationInContextMenu>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Командная панель</value>
+    </title>
+    <groupHorizontalAlign>Center</groupHorizontalAlign>
+    <groupVerticalAlign>Bottom</groupVerticalAlign>
+    <extendedTooltip>
+      <name>ГруппаКоманднаяПанельРасширеннаяПодсказка</name>
+      <id>2</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>AlwaysHorizontal</group>
+      <behavior>Auto</behavior>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <commandBarLocation>Bottom</commandBarLocation>
+  <showCommandBar>true</showCommandBar>
+  <autoCommandBar>
+    <name>ФормаКоманднаяПанель</name>
+    <id>-1</id>
+    <horizontalAlign>Left</horizontalAlign>
+  </autoCommandBar>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>ПриСозданииНаСервере</name>
+  </handlers>
+  <windowOpeningMode>LockOwner</windowOpeningMode>
+  <saveWindowSettings>true</saveWindowSettings>
+  <group>Vertical</group>
+  <allowFormCustomize>true</allowFormCustomize>
+  <enabled>true</enabled>
+  <verticalScroll>UseIfNecessary</verticalScroll>
+  <showTitle>auto</showTitle>
+  <showCloseButton>true</showCloseButton>
+  <attributes>
+    <name>Объект</name>
+    <id>1</id>
+    <valueType>
+      <types>DataProcessorObject.РезультатыПроверкиПодписи</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <main>true</main>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеПодписьНеВернаПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление подпись не верна поле</value>
+    </title>
+    <id>4</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДНеДействительнаПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДНе действительна поле</value>
+    </title>
+    <id>6</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДПредставительНеСопоставленПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДПредставитель не сопоставлен поле</value>
+    </title>
+    <id>7</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДДоверительНеСопоставленПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДДоверитель не сопоставлен поле</value>
+    </title>
+    <id>8</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДСрокДействияНеДействителенПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДСрок действия не действителен поле</value>
+    </title>
+    <id>9</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДПодписьНеВернаПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДПодпись не верна поле</value>
+    </title>
+    <id>10</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПредставлениеМЧДНеПроверенаОператоромЭДОПоле</name>
+    <title>
+      <key>ru</key>
+      <value>Представление МЧДНе проверена оператором ЭДОПоле</value>
+    </title>
+    <id>12</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>Доверенность</name>
+    <title>
+      <key>ru</key>
+      <value>Доверенность</value>
+    </title>
+    <id>13</id>
+    <valueType/>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <commandInterface>
+    <navigationPanel/>
+    <commandBar/>
+  </commandInterface>
+  <extInfo xsi:type="form:ObjectFormExtInfo"/>
+</form:Form>

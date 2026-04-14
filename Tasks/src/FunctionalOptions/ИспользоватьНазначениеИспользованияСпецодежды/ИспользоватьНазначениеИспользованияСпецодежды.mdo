@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b7ed8db7-071d-46bc-b7f5-a24d938dcaa6">
+  <name>ИспользоватьНазначениеИспользованияСпецодежды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать назначение использования спецодежды</value>
+  </synonym>
+  <location>Constant.ИспользоватьНазначениеИспользованияСпецодежды</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

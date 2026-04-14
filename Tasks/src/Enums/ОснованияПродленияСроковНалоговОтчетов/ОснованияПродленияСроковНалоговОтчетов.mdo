@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df210933-1240-4f8b-873e-b34dfee1a2aa">
+  <producedTypes>
+    <refType typeId="470543a3-db95-4246-8b17-2afe890b3ce1" valueTypeId="45f50945-e899-49d8-a232-9a05c6165acc"/>
+    <listType typeId="e99209e1-c115-4590-b4c3-b5423df29e5f" valueTypeId="647fed8b-c5c7-446a-b74a-fd3698c9bd97"/>
+    <managerType typeId="c68d2c07-89ea-40b6-a185-0fe3aa3b3c2c" valueTypeId="6e524b50-d0c2-49e5-88d3-1dcbbedaa09a"/>
+  </producedTypes>
+  <name>ОснованияПродленияСроковНалоговОтчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основания продления сроков налогов отчетов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f20a1e8c-6bd0-42f1-8533-dae618e504f7">
+    <name>МерыУстойчивогоРазвитияП1аАбз1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 1 пункта 1а постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0f027739-3470-457f-86a1-3225dc2a3eaf">
+    <name>МерыУстойчивогоРазвитияП1аАбз2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 2 Пункта 1а постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c403a295-f0cc-4b8f-aa03-6cffe44df1c4">
+    <name>МерыУстойчивогоРазвитияП1аАбз3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 3 Пункта 1а постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4499f5b1-74e3-4a05-a3fa-444ac4fc52e1">
+    <name>МерыУстойчивогоРазвитияП1аАбз4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 4 пункта 1а постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3a9ddbf2-8f94-4429-a0ab-cfe0f74abb9b">
+    <name>МерыУстойчивогоРазвитияП1аАбз5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 5 пункта 1а постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d435d9d3-0038-4fe0-b2b2-3d3f159942d5">
+    <name>МерыУстойчивогоРазвитияП1б</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пункт 1б постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="23135893-a3ab-4170-90ec-c88446ca74f6">
+    <name>МерыУстойчивогоРазвитияП1бИП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пункт 1б постановления Правительства &quot;О мерах по устойчивому развитию&quot; в части страховых взносов с доходов ИП</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="575167f0-4dbb-4635-baec-545a8734af81">
+    <name>МерыУстойчивогоРазвитияП1в</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пункт 1в постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="32ca1065-1a34-4134-8bf2-8489b12e7b00">
+    <name>МерыУстойчивогоРазвитияП3Абз1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 1 пункта 3 постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cffc3683-709b-484d-9804-210347591141">
+    <name>МерыУстойчивогоРазвитияП3Абз2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абзац 2 пункта 3 постановления Правительства &quot;О мерах по устойчивому развитию&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3defc88e-4fc6-4b03-ab02-f02b2b781670">
+    <name>Постановление212ПП_П2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пункт 2 постановления Правительства Москвы №212-ПП</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bb59ee81-6c91-4194-8045-1364e3ea2d86">
+    <name>РазъясненияФСС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разъяснения ФСС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f544d5ec-5d05-4cea-8a5b-9cd63a64a0ac">
+    <name>РазъясненияМинюста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разъяснения Министерства Юстиции</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="549725d9-960c-458c-ac60-541fba41c0a1">
+    <name>ПостановлениеПравительства470</name>
+    <synonym>
+      <key>ru</key>
+      <value>Постановление Правительства Российской Федерации №470 от 25.03.2022</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

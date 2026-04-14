@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b1264c1-72e4-475a-945f-922ad97bfd4b">
+  <name>КомпонентыАмортизацииОС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Компоненты амортизации ОС</value>
+  </synonym>
+  <location>Constant.КомпонентыАмортизацииОС</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.РасчетАмортизации.Dimension.КомпонентАмортизации</content>
+  <content>Catalog.КомпонентыАмортизацииОС</content>
+  <content>Document.ИзменениеПараметровНачисленияАмортизацииОС.TabularSection.КомпонентыАмортизации</content>
+</mdclass:FunctionalOption>

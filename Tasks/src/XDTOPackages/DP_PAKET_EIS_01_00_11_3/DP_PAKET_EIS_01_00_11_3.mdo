@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="222ccf09-7e9b-40e9-83e7-06e6d2cc7306">
+  <name>DP_PAKET_EIS_01_00_11_3</name>
+  <synonym>
+    <key>ru</key>
+    <value>D p PAKET EIS 01 00 11 3</value>
+  </synonym>
+  <namespace>DP_PAKET_EIS_01_00_11_3</namespace>
+</mdclass:XDTOPackage>

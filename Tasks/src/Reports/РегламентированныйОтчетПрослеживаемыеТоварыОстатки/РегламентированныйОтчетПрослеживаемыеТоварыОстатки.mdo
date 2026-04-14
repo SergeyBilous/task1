@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbd7cd91-6f9d-4062-a856-294ca72638c5">
+  <producedTypes>
+    <objectType typeId="aa2b3bf8-99d7-4ffa-b6af-261cf1d0c4b9" valueTypeId="d32511ca-910a-473b-848e-b2357035f5d0"/>
+    <managerType typeId="5ca8e4fb-ff94-4392-8b71-f5ce9653f0e6" valueTypeId="1661319d-2724-41b1-9970-ac6b8dda0686"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетПрослеживаемыеТоварыОстатки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомление об остатках товаров, подлежащих прослеживаемости</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетПрослеживаемыеТоварыОстатки.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="dc64becd-df8f-49d5-9977-16b638b8ec4d">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уведомление об остатках товаров, подлежащих прослеживаемости</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cd495572-603e-48e5-940a-78d458f6e83c">
+    <name>ФормаЗаполненияИНН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма заполнения ИНН</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="6db1a54a-10dc-45d4-920a-1386b7813797">
+    <name>ФормаОтчета2021Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уведомление об остатках товаров, подлежащих прослеживаемости</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="e0a6b767-f25e-481f-a014-91774d5b2198">
+    <name>НастройкиЗагрузкиXML2021Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки из файла XML 2021 (кв.3)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="a8364a6c-7763-4534-b18c-a10ee19f0ee0">
+    <name>НастройкиСравнения2021Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2021 (кв.3)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="44db57d6-afd2-41ba-88f3-07e86563ad3c">
+    <name>ПечатныйБланк2021Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="acfbfec4-9ae5-4962-9b02-5dea62f7aeb9">
+    <name>СпискиВыбора2021Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки выбора значений</value>
+    </synonym>
+  </templates>
+  <templates uuid="dc471783-429a-430f-845f-ebd88b794e5b">
+    <name>СхемаВыгрузки502</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="5415554e-1fe0-4984-bdf7-9a936ff156cb">
+    <name>ФормаОтчета2021Кв3_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения</value>
+    </synonym>
+  </templates>
+  <templates uuid="150312f4-cb39-43f1-9384-6eb2d2e2600d">
+    <name>ФормаОтчета2021Кв3_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Титульный</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

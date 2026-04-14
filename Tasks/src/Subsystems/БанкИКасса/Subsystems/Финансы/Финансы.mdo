@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3883e4bc-b9fc-4fe2-9911-9282551a2b67">
+  <name>Финансы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Финансы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.СостояниеЗаявокНаКредит</content>
+  <content>InformationRegister.ЖурналСтатусовФинОтчетностиВБанки</content>
+  <parentSubsystem>Subsystem.БанкИКасса</parentSubsystem>
+</mdclass:Subsystem>
